@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0}html,body{height:100%}
+body{background:radial-gradient(circle at 50% 35%,#3fa0e6,#1167b8 75%);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.wrap{position:relative;height:min(100dvh,100vh);max-height:100dvh;aspect-ratio:9/16;max-width:100vw}
+video{width:100%;height:100%;object-fit:contain;display:block}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,40,90,.25);border:0;cursor:pointer;width:100%}
+.play span{width:min(38vw,170px);height:min(38vw,170px);border-radius:50%;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;animation:pulse 1.6s ease-in-out infinite}
+.play svg{width:45%;height:45%;margin-left:8%;fill:#1167b8}
+.play.again span{animation:none}.play.again svg{margin-left:0}
+.hidden{display:none}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.list{padding:24px;max-width:900px;width:100%}.list h1{font-size:28px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.grid a{background:#fff;color:#1167b8;text-decoration:none;font-weight:700;font-size:20px;padding:18px 12px;border-radius:14px;text-align:center}
+body.lijst{align-items:flex-start}
